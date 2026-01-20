@@ -1,0 +1,183 @@
+:root {
+    --yellow: #FFC107;
+    --green: #198754;
+    --dirty-white: #F0F0F0;
+    --red: #ff6767
+}
+
+body {
+    min-height: 100vh;
+    background: var(--dirty-white);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: var(--green);
+    padding: 1rem 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    min-height: 92px;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar .container {
+    max-width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    object-fit: cover;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.user-role {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logout-button i {
+    font-size: 1.1rem;
+}
+
+.main-content {
+    padding: 4rem 0;
+}
+
+.action-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    border: none;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    .action-card {
+        width: 100%; /* Make cards full width on small screens */
+        padding: 1.5rem; /* Reduce padding for smaller screens */
+    }
+}
+
+.action-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.action-card:hover::before {
+    opacity: 1;
+}
+
+.action-card.manage_students {
+    background-color: var(--green);
+    color: white;
+}
+
+.action-card.manage_candidates {
+    background-color: var(--yellow);
+    color: black;
+}
+.action-card.manage_election {
+    background-color: var(--red);
+    color: white;
+}
+
+.action-card i {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.action-card h3 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+}
+
+/* Ensure responsiveness */
+@media (max-width: 768px) {
+    .action-card {
+        width: 100%;  /* Make the cards take full width on smaller screens */
+    }
+}

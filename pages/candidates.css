@@ -1,0 +1,985 @@
+:root {
+    --yellow: #FFC107;
+    --green: #198754;
+    --dirty-white: #F0F0F0;
+    --primary: #198754;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+}
+
+body {
+    background-color: #f5f7fa;
+    min-height: 100vh;
+    background: var(--dirty-white);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.nav-pills .nav-link {
+    color: white;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin-right: 0.5rem;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-pills .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-weight: 600;
+}
+
+.pulso-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pulso-logo img {
+    height: 150px;
+    width: 180px;
+    margin-top: -50px;
+    margin-bottom: -50px;
+    left: -100px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar {
+    background: linear-gradient(135deg, var(--primary) 0%, #146c43 100%);
+    padding: 1rem 0;
+    position: relative;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar .container {
+    max-width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    object-fit: cover;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.user-role {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logout-button i {
+    font-size: 1.1rem;
+}
+
+.header-banner {
+    background-color: var(--green);
+    background-image: linear-gradient(rgba(25, 135, 84, 0.671), rgba(25, 135, 84, 0.63)), url(../img/bg_img.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.header-banner h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.header-banner p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+.partylist-section {
+    padding: 3rem 0;
+}
+
+.partylist-block {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.partylist-header {
+    background-color: var(--green);
+    color: white;
+    padding: 2rem;
+}
+
+.party-name {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.party-tagline {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.party-description {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.party-description ul {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.party-description li {
+    margin-bottom: 0.3rem;
+}
+
+.party-leaders {
+    justify-content: flex-end;
+}
+
+.partylist-members {
+    padding: 2rem;
+}
+
+.members-title {
+    color: var(--green);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Enhanced Candidate Cards */
+.candidate.card {
+    border: 1px solid #e9ecef;
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+.candidate.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-body {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.card-title {
+    margin-left: 20px;
+}
+
+.candidate-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--primary);
+}
+
+.candidate-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.candidate-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.candidate-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--dark);
+    margin: 0;
+}
+
+.candidate-partylist {
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Selected State */
+.card.selected {
+    border: 2px solid var(--primary);
+    background-color: #f8f9fa;
+}
+
+.card.selected::before {
+    content: '✓';
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 24px;
+    height: 24px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.candidate-position,
+.candidate-college {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.college-group h4 {
+    color: var(--secondary);
+    font-size: 1.3rem;
+    margin: 1.5rem 0;
+    padding-left: 1rem;
+    border-left: 4px solid var(--primary);
+}
+
+@media (max-width: 768px) {
+    .party-leaders {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .candidate-card.me-4 {
+        margin-right: 0 !important;
+        margin-bottom: 1rem;
+    }
+
+    .party-info {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+}
+
+.page-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: auto;
+}
+
+.page-transition {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-transition.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+
+.transition-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--green);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-transition.active .transition-overlay {
+    transform: scaleY(1);
+    transform-origin: top;
+}
+
+.loader-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.page-transition.active .loader-container {
+    opacity: 1;
+    transition-delay: 0.2s;
+}
+
+.loader-icon {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loader-icon img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+}
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 3px solid #FFF;
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+.loader::after {
+    content: '';
+    box-sizing: border-box;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    border-bottom-color: var(--yellow);
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-banner h1 {
+        font-size: 1.5rem;
+    }
+
+    .header-banner p {
+        font-size: 1rem;
+    }
+}
+
+.card {
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card.selected {
+    background-color: #198754;
+    /* Bootstrap green */
+    color: white;
+    /* Optional: adjust text color for contrast */
+    border-color: #146c43;
+    /* Optional: darker green for border */
+}
+
+h2.text-primary {
+    margin-top: 40px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #198754;
+    text-transform: uppercase;
+}
+
+h3 {
+    color: #198754;
+    margin-top: 20px;
+}
+
+.card.selected {
+    background-color: #198754 !important;
+    /* Ensure green is applied even if other styles exist */
+    color: white;
+    border-color: #146c43;
+}
+
+.card {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card:hover {
+    background-color: #d4edda;
+    /* Optional: If you want a hover effect */
+}
+
+/* Side Panel Styles */
+/* Style for the floating panel */
+.side-panel {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    position: sticky;
+    top: 100px;
+    height: calc(100vh - 120px);
+    overflow-y: auto;
+    box-shadow: var(--shadow-md);
+}
+
+.side-panel h4 {
+    color: var(--primary);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.side-panel h5 {
+    color: var(--secondary);
+    font-size: 1.1rem;
+    margin: 1rem 0;
+}
+
+.side-panel ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 1.5rem;
+}
+
+.side-panel li {
+    padding: 0.5rem;
+    border-radius: 8px;
+    background: var(--light-gray);
+    margin-bottom: 0.5rem;
+}
+
+.selection-list {
+    margin-bottom: 2rem;
+}
+
+.selection-list h5 {
+    color: var(--secondary);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.selection-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.selection-list li {
+    background: #f8f9fa;
+    padding: 0.75rem;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    border: 1px solid #e9ecef;
+}
+
+/* Enhanced Abstain Option */
+.abstain-option {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+    border: 1px dashed #dee2e6;
+    transition: all 0.3s ease;
+}
+
+.abstain-option:hover {
+    background: white;
+    border-color: var(--primary);
+}
+
+.abstain-option label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Submit Button */
+.submit-container {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    padding: 1rem;
+    border-top: 1px solid #e9ecef;
+    text-align: center;
+    margin-top: auto;
+}
+
+.btn-submit {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background: #146c43;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* Style for the main content */
+.container {
+    margin-left: 320px;
+    /* Make space for the side panel */
+}
+
+.voting-container {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.main-content {
+    padding-right: 2rem;
+}
+
+/* Position Sections */
+.position-section {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-md);
+}
+
+.position-section h3 {
+    color: var(--primary);
+    font-size: 1.75rem;
+    font-weight: 600;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #e9ecef;
+    position: relative;
+}
+
+.position-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100px;
+    height: 2px;
+    background: var(--primary);
+}
+
+
+/* Make the side panel content scrollable */
+.candidate-info {
+    max-height: auto;
+    overflow-y: auto;
+}
+
+/* Style for the Abstain option */
+.row .form-check-label {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #495057;
+    padding: 10px 0;
+}
+
+.row .form-check-input {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* Additional styles for hover and active states for the Abstain radio button */
+.row .form-check-input:hover {
+    background-color: #f0f0f0;
+}
+
+.row .form-check-input:checked {
+    background-color: #198754;
+    /* Same color as navbar for consistency */
+    border-color: #198754;
+}
+
+/* Styling for the abstain section, giving it a distinct look */
+.row .form-check-label {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.row .form-check-label input:checked+span {
+    color: #198754;
+    /* Green color for the checked state */
+}
+
+/* For the "Abstain" label text, set a different color when checked */
+.row input[type="radio"]:checked~.form-check-label {
+    color: #198754;
+    /* Highlight when checked */
+}
+
+/* Style for the side panel to distinguish Abstain option */
+#candidate-info ul li {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+#candidate-info ul li#abstain {
+    font-style: italic;
+    color: #ff5722;
+    /* Orange color to highlight abstain */
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .voting-container {
+        grid-template-columns: 1fr;
+    }
+
+    .side-panel {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        height: auto;
+        max-height: 50vh;
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+        z-index: 999;
+    }
+
+    .main-content {
+        padding-right: 0;
+        margin-bottom: 60vh;
+    }
+}
+
+/* Mobile Responsiveness Enhancements */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.5rem 1rem;
+        min-height: auto;
+    }
+
+    .navbar .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .navbar-brand,
+    .pulso-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar-brand img,
+    .pulso-logo img {
+        height: 70px;
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+    }
+
+    .pulso-logo {
+        margin-left: 1rem;
+    }
+
+    .nav-pills {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-pills .nav-link {
+        padding: 0.5rem 1rem;
+        margin-right: 0.25rem;
+        margin-left: 0.25rem;
+        font-size: 0.9rem;
+    }
+
+    .container a {
+        text-decoration: none;
+    }
+
+    .user-profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+        padding: 1rem;
+        margin-left: 3.5rem;
+        width: 100%;
+    }
+
+    .user-profile img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logout-button {
+        margin-top: 0.5rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    /* Header Banner */
+    .header-banner {
+        padding: 1rem 0;
+    }
+
+    .header-banner h1 {
+        font-size: 1.5rem;
+    }
+
+    /* Candidate Cards */
+    .candidate.card {
+        margin-bottom: 1rem;
+    }
+
+    .card-body {
+        grid-template-columns: auto 1fr;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .candidate-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .card-title {
+        margin-left: 10px;
+    }
+
+    .candidate-name {
+        font-size: 1rem;
+    }
+
+    .candidate-partylist {
+        font-size: 0.8rem;
+    }
+
+    .side-panel h4 {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .side-panel h5 {
+        font-size: 0.9rem;
+    }
+
+    /* College Groups */
+    .college-group h4 {
+        font-size: 1.2rem;
+        padding-left: 0.5rem;
+    }
+
+    /* Position Sections */
+    .position-section {
+        padding: 1rem;
+    }
+
+    .position-section h3 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    /* Submit Button */
+    .submit-container {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 0.75rem;
+        background: white;
+        box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+        z-index: 1001;
+    }
+
+    .btn-submit {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    /* Adjust voting layout */
+    .voting-container {
+        grid-template-columns: 1fr;
+    }
+
+    .side-panel {
+        position: inherit;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        height: auto;
+        max-height: 50vh;
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+        z-index: 999;
+    }
+
+    /* Prevent side panel from pushing content too far down */
+    .container {
+        margin-left: 0;
+        margin-bottom: 150px;
+        /* Space for side panel and submit button */
+    }
+}
+
+/* Ultra-small screens additional adjustments */
+@media (max-width: 480px) {
+
+    .navbar {
+        height: 370px;
+    }
+
+    .nav-pills {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 1rem;
+    }
+
+    .header-banner {
+        height: 100px;
+    }
+
+    .nav-pills .nav-link {
+        width: 100%;
+        text-align: center;
+        margin: 0.25rem 0;
+    }
+
+    .side-panel {
+        max-height: 40vh;
+    }
+
+    .candidate-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .candidate-name {
+        font-size: 0.9rem;
+    }
+
+    .card-body {
+        gap: 0.5rem;
+        padding: 0.75rem;
+    }
+
+    .btn-submit {
+        font-size: 0.8rem;
+    }
+}

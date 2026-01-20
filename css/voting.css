@@ -1,0 +1,532 @@
+:root {
+    --yellow: #FFC107;
+    --green: #198754;
+    --dirty-white: #F0F0F0;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--dirty-white);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.nav-pills .nav-link {
+    color: white;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin-right: 0.5rem;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-pills .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-weight: 600;
+}
+
+.pulso-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pulso-logo img {
+    height: 150px;
+    width: 180px;
+    margin-top: -50px;
+    margin-bottom: -50px;
+    margin-right: -90px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar {
+    background-color: var(--green);
+    padding: 1rem 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    min-height: 92px;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar .container {
+    max-width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    object-fit: cover;
+}
+
+.container a {
+    text-decoration: none;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.user-role {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logout-button i {
+    font-size: 1.1rem;
+}
+
+.header-banner {
+    background-color: var(--primary);
+    background-image: linear-gradient(rgba(25, 135, 84, 0.671),
+            rgba(25, 135, 84, 0.63)), url(../img/bg_img.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.header-banner h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.header-banner p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+.candidate-section {
+    padding: 3rem 0;
+}
+
+.candidate-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.candidate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.candidate-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background-color: var(--green);
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.candidate-image img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.candidate-info {
+    padding: 1.5rem;
+    text-align: center;
+    background-color: var(--green);
+    color: white;
+}
+
+.candidate-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.candidate-party {
+    font-size: 1rem;
+    opacity: 0.9;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.vote-btn {
+    background-color: var(--yellow);
+    color: black;
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.vote-btn:hover {
+    background-color: #ffca2c;
+    transform: translateY(-2px);
+}
+
+.abstain-btn {
+    background-color: var(--yellow);
+    color: black;
+    border: none;
+    padding: 1rem 3rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 2rem;
+}
+
+.abstain-btn:hover {
+    background-color: #ffca2c;
+    transform: translateY(-2px);
+}
+
+.page-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.page-transition {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-transition.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+
+.transition-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--green);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-transition.active .transition-overlay {
+    transform: scaleY(1);
+    transform-origin: top;
+}
+
+.loader-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.page-transition.active .loader-container {
+    opacity: 1;
+    transition-delay: 0.2s;
+}
+
+.loader-icon {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loader-icon img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+}
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 3px solid #FFF;
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+.loader::after {
+    content: '';
+    box-sizing: border-box;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    border-bottom-color: var(--yellow);
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.5rem 1rem;
+        min-height: auto;
+    }
+
+    .navbar .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .navbar-brand,
+    .pulso-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar-brand img,
+    .pulso-logo img {
+        height: 70px;
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+    }
+
+    .pulso-logo {
+        margin-left: 1rem;
+    }
+
+    .nav-pills {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+        margin-left: 1.5rem;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-pills .nav-link {
+        padding: 0.5rem 1rem;
+        margin-right: 0.25rem;
+        margin-left: 0.25rem;
+        font-size: 0.9rem;
+    }
+
+    .user-profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+        margin-left: 3.5rem;
+        padding: 1rem;
+        width: 100%;
+    }
+
+    .user-profile img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logout-button {
+        margin-top: 0.5rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Responsive Main Content */
+.main-content {
+    padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 1rem 0;
+    }
+
+    .row.g-4 {
+        gap: 1rem !important;
+    }
+
+    .action-card {
+        height: auto;
+        padding: 1.5rem;
+    }
+
+    .action-card i {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .action-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .receipt-btn {
+        margin-top: 1.5rem;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 0.5rem;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .nav-pills {
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-pills .nav-link {
+        text-align: center;
+        margin: 0.25rem 0;
+        padding: 0.6rem;
+    }
+
+    .navbar-brand img,
+    .pulso-logo img {
+        height: 60px;
+        width: auto;
+        object-fit: contain;
+        margin-left: -25px;
+        margin-right: -10px
+    }
+
+    .user-profile {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .main-content {
+        padding: 1rem;
+        margin-top: -5rem;
+    }
+
+    .row.g-4 {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .action-card {
+        margin-bottom: 1rem;
+    }
+
+    .receipt-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.nav-pills .nav-link {
+    color: white;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin-right: 0.5rem;
+}

@@ -1,0 +1,548 @@
+[26-Nov-2024 12:47:21 Europe/Berlin] Error inserting vote for student 22143087, candidate 20: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'college' cannot be null
+[26-Nov-2024 12:54:16 Europe/Berlin] Error inserting vote for student 22143087, candidate 26: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '8-22143087-councilor' for key 'unique_vote_per_position'
+[26-Nov-2024 12:55:28 Europe/Berlin] Student 22143087 has already voted for position councilor in election 8.
+[26-Nov-2024 12:58:21 Europe/Berlin] Error inserting vote for student 22143087, candidate 26: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '8-22143087-councilor' for key 'unique_vote_per_position'
+[26-Nov-2024 13:00:07 Europe/Berlin] Error inserting vote for student 22143087, candidate 26: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '8-22143087-councilor' for key 'unique_vote_per_position'
+[26-Nov-2024 13:02:09 Europe/Berlin] Error inserting vote for student 22143087, candidate 26: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '8-22143087-councilor' for key 'unique_vote_per_position'
+[26-Nov-2024 13:17:13 Europe/Berlin] Student 22143087 already voted in election 8.
+[26-Nov-2024 13:23:52 Europe/Berlin] Student 22143088 already voted in election 8.
+[27-Nov-2024 14:04:12 Europe/Berlin] Error processing votes: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'candidate_id' cannot be null
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Undefined array key "student regent" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Undefined array key "student regent" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Undefined array key "deputy student regent" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Undefined array key "deputy student regent" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:29:04 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 204
+[27-Nov-2024 14:42:52 Europe/Berlin] User not logged in, redirecting to login.
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:13:08 Europe/Berlin] PHP Warning:  Undefined array key "null" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 140
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:22:44 Europe/Berlin] PHP Warning:  Undefined variable $is_selected in C:\xampp\htdocs\pulso\pages\voting_result.php on line 284
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:32:16 Europe/Berlin] PHP Warning:  Undefined variable $abstain_votes in C:\xampp\htdocs\pulso\pages\voting_result.php on line 299
+[27-Nov-2024 15:37:27 Europe/Berlin] PHP Warning:  Undefined variable $stmt_all_candidates in C:\xampp\htdocs\pulso\pages\voting_result.php on line 105
+[27-Nov-2024 15:37:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch() on null in C:\xampp\htdocs\pulso\pages\voting_result.php:105
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pulso\pages\voting_result.php on line 105
+[27-Nov-2024 15:38:18 Europe/Berlin] PHP Warning:  Undefined variable $stmt_all_candidates in C:\xampp\htdocs\pulso\pages\voting_result.php on line 105
+[27-Nov-2024 15:38:18 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function fetch() on null in C:\xampp\htdocs\pulso\pages\voting_result.php:105
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pulso\pages\voting_result.php on line 105
+[27-Nov-2024 15:46:26 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in C:\xampp\htdocs\pulso\pages\voting_result.php:97
+Stack trace:
+#0 C:\xampp\htdocs\pulso\pages\voting_result.php(97): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\pulso\pages\voting_result.php on line 97
+[27-Nov-2024 15:46:42 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in C:\xampp\htdocs\pulso\pages\voting_result.php:97
+Stack trace:
+#0 C:\xampp\htdocs\pulso\pages\voting_result.php(97): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\pulso\pages\voting_result.php on line 97
+[27-Nov-2024 16:11:00 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in C:\xampp\htdocs\pulso\pages\voting_result.php:97
+Stack trace:
+#0 C:\xampp\htdocs\pulso\pages\voting_result.php(97): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\pulso\pages\voting_result.php on line 97
+[27-Nov-2024 16:11:03 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in C:\xampp\htdocs\pulso\pages\voting_result.php:97
+Stack trace:
+#0 C:\xampp\htdocs\pulso\pages\voting_result.php(97): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\pulso\pages\voting_result.php on line 97
+[04-Dec-2024 16:37:21 Europe/Berlin] User not logged in, redirecting to login.
+[04-Dec-2024 16:43:39 Europe/Berlin] User not logged in, redirecting to login.
+[04-Dec-2024 16:48:11 Europe/Berlin] User not logged in, redirecting to login.
+[04-Dec-2024 23:14:57 Europe/Berlin] User not logged in, redirecting to login.
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:42 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:47:51 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 285
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:36 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:48:49 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 115
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 115
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 116
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 116
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 117
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 117
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 118
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 118
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 119
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 119
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 120
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 120
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $row in C:\xampp\htdocs\pulso\pages\voting_result.php on line 120
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\pulso\pages\voting_result.php on line 120
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $position in C:\xampp\htdocs\pulso\pages\voting_result.php on line 114
+[06-Dec-2024 11:52:00 Europe/Berlin] PHP Warning:  Undefined variable $college in C:\xampp\htdocs\pulso\pages\voting_result.php on line 114
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:10 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 286
+[06-Dec-2024 11:52:39 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:52:39 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:52:39 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:02 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 320
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 298
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 298
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 298
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:53:56 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:54:20 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:55:09 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 330
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 11:57:29 Europe/Berlin] PHP Warning:  Undefined array key "candidate_id" in C:\xampp\htdocs\pulso\pages\voting_result.php on line 288
+[06-Dec-2024 14:58:02 Europe/Berlin] No student found with school_id: 123
+[06-Dec-2024 14:58:02 Europe/Berlin] Error fetching college for student 123: Student not found.
+[06-Dec-2024 15:12:08 Europe/Berlin] No student found with school_id: 123
+[06-Dec-2024 15:12:08 Europe/Berlin] Error fetching college for student 123: Student not found.
+[06-Dec-2024 18:52:36 Europe/Berlin] User not logged in, redirecting to login.
+[06-Dec-2024 19:08:48 Europe/Berlin] User not logged in, redirecting to login.

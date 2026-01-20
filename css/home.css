@@ -1,0 +1,432 @@
+:root {
+    --yellow: #FFC107;
+    --green: #198754;
+    --dirty-white: #F0F0F0;
+    --primary: #198754;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--dirty-white);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-pills .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-weight: 600;
+}
+
+.navbar {
+    background: linear-gradient(135deg, var(--primary) 0%, #146c43 100%);
+    padding: 1rem 0;
+    position: relative;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    max-width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pulso-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pulso-logo img {
+    height: 150px;
+    width: 180px;
+    margin-top: -50px;
+    margin-bottom: -50px;
+    margin-right: 5rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar .container {
+    max-width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    object-fit: cover;
+}
+
+.container a {
+    text-decoration: none;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.user-role {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logout-button i {
+    font-size: 1.1rem;
+}
+
+.main-content {
+    padding: 4rem 0;
+}
+
+.justify-content-center {
+    margin-top: 5rem;
+}
+
+.action-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    border: none;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.action-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.action-card:hover::before {
+    opacity: 1;
+}
+
+.action-card.vote {
+    background-color: var(--green);
+    color: white;
+}
+
+.action-card.candidates {
+    background-color: var(--yellow);
+    color: black;
+}
+
+.action-card i {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.action-card h3 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+}
+
+.receipt-btn {
+    background-color: var(--green);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 3rem;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.receipt-btn:hover {
+    background-color: #157347;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.receipt-btn i {
+    font-size: 1.25rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.5rem 1rem;
+        min-height: auto;
+    }
+
+    .navbar .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .navbar-brand,
+    .pulso-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar-brand img,
+    .pulso-logo img {
+        height: 70px;
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+    }
+
+    .pulso-logo {
+        margin-left: 1rem;
+    }
+
+    .nav-pills {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+        margin-left: 1.5rem;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-pills .nav-link {
+        padding: 0.5rem 1rem;
+        margin-right: 0.25rem;
+        margin-left: 0.25rem;
+        font-size: 0.9rem;
+    }
+
+    .user-profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+        padding: 1rem;
+        width: 100%;
+    }
+
+    .user-profile img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logout-button {
+        margin-top: 0.5rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Responsive Main Content */
+.main-content {
+    padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 1rem 0;
+    }
+
+    .row.g-4 {
+        gap: 1rem !important;
+    }
+
+    .action-card {
+        height: auto;
+        padding: 1.5rem;
+    }
+
+    .action-card i {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .action-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .receipt-btn {
+        margin-top: 1.5rem;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 0.5rem;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    .nav-pills {
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nav-pills .nav-link {
+        text-align: center;
+        margin: 0.25rem 0;
+        padding: 0.6rem;
+    }
+
+    .navbar-brand img,
+    .pulso-logo img {
+        height: 60px;
+        width: auto;
+        object-fit: contain;
+        margin-left: -25px;
+        margin-right: -10px
+    }
+
+    .user-profile {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .main-content {
+        padding: 1rem;
+        margin-top: -5rem;
+    }
+
+    .row.g-4 {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .action-card {
+        margin-bottom: 1rem;
+    }
+
+    .receipt-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.nav-pills .nav-link {
+    color: white;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin-right: 0.5rem;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    height: 30rem;
+    margin: 5rem auto;
+    display: block;
+    border: 4px solid var(--primary);
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+video:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}

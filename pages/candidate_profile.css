@@ -1,0 +1,487 @@
+:root {
+    --yellow: #FFC107;
+    --green: #198754;
+    --dirty-white: #F0F0F0;
+    --primary: #198754;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+}
+
+body {
+    background-color: #f5f7fa;
+    min-height: 100vh;
+    background: var(--dirty-white);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.nav-pills .nav-link {
+    color: white;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    margin-right: 0.5rem;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-pills .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    font-weight: 600;
+}
+
+.pulso-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pulso-logo img {
+    height: 150px;
+    width: 180px;
+    margin-top: -50px;
+    margin-bottom: -50px;
+    left: -100px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar {
+    background: linear-gradient(135deg, var(--primary) 0%, #146c43 100%);
+    padding: 1rem 0;
+    position: relative;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.navbar .container {
+    max-width: 1320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.user-profile:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.user-profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    object-fit: cover;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.user-role {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logout-button i {
+    font-size: 1.1rem;
+}
+
+/* Candidate Details Specific Styles */
+.candidate-header {
+    background-color: var(--green);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+}
+
+.candidate-profile {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.candidate-image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid white;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.candidate-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.candidate-basic-info h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.info-card h2 {
+    color: var(--green);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.platform-item {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+    border-left: 3px solid var(--green);
+}
+
+.platform-item h3 {
+    font-size: 1.2rem;
+    color: var(--green);
+    margin-bottom: 0.5rem;
+}
+
+.achievement-list {
+    list-style: none;
+    padding: 0;
+}
+
+.achievement-list li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.achievement-list li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+}
+
+@media (max-width: 768px) {
+    .candidate-profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .candidate-image {
+        width: 150px;
+        height: 150px;
+    }
+
+    .candidate-basic-info h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .voting-container {
+        grid-template-columns: 1fr;
+    }
+
+    .side-panel {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        height: auto;
+        max-height: 50vh;
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+        z-index: 999;
+    }
+
+    .main-content {
+        padding-right: 0;
+        margin-bottom: 60vh;
+    }
+}
+
+/* Mobile Responsiveness Enhancements */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.5rem 1rem;
+        min-height: auto;
+    }
+
+    .navbar .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .navbar-brand,
+    .pulso-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar-brand img,
+    .pulso-logo img {
+        height: 70px;
+        width: auto;
+        max-width: 180px;
+        object-fit: contain;
+    }
+
+    .pulso-logo {
+        margin-left: 1rem;
+    }
+
+    .nav-pills {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .nav-pills .nav-link {
+        padding: 0.5rem 1rem;
+        margin-right: 0.25rem;
+        margin-left: 0.25rem;
+        font-size: 0.9rem;
+    }
+
+    .container a {
+        text-decoration: none;
+    }
+
+    .user-profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+        padding: 1rem;
+        margin-left: 3.5rem;
+        width: 100%;
+    }
+
+    .user-profile img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .logout-button {
+        margin-top: 0.5rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    /* Header Banner */
+    .header-banner {
+        padding: 1rem 0;
+    }
+
+    .header-banner h1 {
+        font-size: 1.5rem;
+    }
+
+    /* Candidate Cards */
+    .candidate.card {
+        margin-bottom: 1rem;
+    }
+
+    .card-body {
+        grid-template-columns: auto 1fr;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .candidate-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .card-title {
+        margin-left: 10px;
+    }
+
+    .candidate-name {
+        font-size: 1rem;
+    }
+
+    .candidate-partylist {
+        font-size: 0.8rem;
+    }
+
+    .side-panel h4 {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .side-panel h5 {
+        font-size: 0.9rem;
+    }
+
+    /* College Groups */
+    .college-group h4 {
+        font-size: 1.2rem;
+        padding-left: 0.5rem;
+    }
+
+    /* Position Sections */
+    .position-section {
+        padding: 1rem;
+    }
+
+    .position-section h3 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    /* Submit Button */
+    .submit-container {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 0.75rem;
+        background: white;
+        box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+        z-index: 1001;
+    }
+
+    .btn-submit {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    /* Adjust voting layout */
+    .voting-container {
+        grid-template-columns: 1fr;
+    }
+
+    .side-panel {
+        position: inherit;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        height: auto;
+        max-height: 50vh;
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+        z-index: 999;
+    }
+
+    /* Prevent side panel from pushing content too far down */
+    .container {
+        margin-left: 0;
+        margin-bottom: 150px;
+        /* Space for side panel and submit button */
+    }
+}
+
+/* Ultra-small screens additional adjustments */
+@media (max-width: 480px) {
+
+    .navbar {
+        height: 370px;
+    }
+
+    .nav-pills {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 1rem;
+    }
+
+    .header-banner {
+        height: 100px;
+    }
+
+    .nav-pills .nav-link {
+        width: 100%;
+        text-align: center;
+        margin: 0.25rem 0;
+    }
+
+    .side-panel {
+        max-height: 40vh;
+    }
+
+    .candidate-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .candidate-name {
+        font-size: 0.9rem;
+    }
+
+    .card-body {
+        gap: 0.5rem;
+        padding: 0.75rem;
+    }
+
+    .btn-submit {
+        font-size: 0.8rem;
+    }
+}
